@@ -1751,7 +1751,7 @@ var convnetjs = convnetjs || { REVISION: 'ALPHA' };
 (function(lib) {
   "use strict";
   if (typeof module === "undefined" || typeof module.exports === "undefined") {
-    window.jsfeat = lib; // in ordinary browser attach library to window
+    window.convnetjs = lib; // in ordinary browser attach library to window
   } else {
     module.exports = lib; // in nodejs
   }
